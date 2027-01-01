@@ -5,7 +5,7 @@
 
 // Replace with your deployed Google Apps Script Web App /exec URL
 // See google-apps-script/SHEETS_SETUP.md for step-by-step instructions.
-const GOOGLE_SCRIPT_URL = 'PASTE_YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL_HERE';
+const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbzyj1Bo_PnsS_PlhvEmqdJlowdfmQigRBRE_2qJDldILbdDAKpCGOwg_FDnIPnLsMez/exec';
 
 document.addEventListener('DOMContentLoaded', () => {
   const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
